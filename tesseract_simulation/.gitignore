@@ -1,0 +1,18 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Pygame / display cache
+.pytest_cache/
+*.log
+
+# OS generated
+.DS_Store
+Thumbs.db
