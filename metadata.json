@@ -1,6 +1,0 @@
-{
-  "name": "Tesseract 4D Hypercube Simulation",
-  "description": "Mathematically accurate four-dimensional hypercube (tesseract) simulation with genuine 4D rotations, perspective projections, and cubic cell size exchange verification.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
